@@ -6,7 +6,7 @@ You’ll run the bot and Pandora on one Windows PC. The **Discord application ow
 
 ## 1. Get the files
 
-[Download the Windows wizard preview ZIP](https://github.com/Anubiis99/PandoraBot-Downloads/releases/download/wizard-preview-1/PandoraBot-Wizard-Preview-Windows-x64.zip) under **Releases**. Select **Extract All** and keep the folder in a permanent location. The ZIP includes Node.js and the bot libraries. Use a current version of Edge or Chrome.
+[Download the Windows wizard preview ZIP](https://github.com/Anubiis99/PandoraBot-Downloads/releases/download/wizard-preview-2/PandoraBot-Wizard-Preview-2-Windows-x64.zip) under **Releases**. Select **Extract All** and keep the folder in a permanent location. The ZIP includes Node.js and the bot libraries. Use a current version of Edge or Chrome.
 
 Open **PandoraBot.exe** to begin. Run **Start.cmd** only if you prefer a console. Never start both. Use **Setup.html** in the extracted folder for the illustrated checklist. To check the bundle, open a terminal there and run `.\Start.cmd test`. This checks local libraries without signing in.
 
@@ -14,7 +14,7 @@ Open **PandoraBot.exe** to begin. Run **Start.cmd** only if you prefer a console
 
 ## 2. Connect Discord
 
-1. Sign in to the [Discord Developer Portal](https://discord.com/developers/applications) as the person who will host. Create an application or open the dedicated bot you already own.
+1. Sign in to the [Discord Developer Portal](https://discord.com/developers/applications) as the person who will host. Choose **New Application** and name it **Pandora Bot**, or open the dedicated bot you already own.
 2. Under **Installation**, enable **Guild Install**, set **Install Link** to **None** and save. On **Bot**, turn off **Public Bot** for this private setup. Leave privileged intents off and the Interactions Endpoint URL empty.
 3. Choose **Get started** or **Start PandoraBot**. Reuse the saved bot token if you have one. Otherwise, obtain it on the **Bot** page. **Reset Token** invalidates the previous token, so use it only if needed. Paste the bot token into the launcher’s hidden prompt. Saving it for your Windows account is optional.
 4. Click **Invite my bot** if the wizard asks. Choose **Add to Server**, select your private server and authorize **View Channels**, **Send Messages**, **Connect** and **Speak**. The private app owner needs **Manage Server** to install it. Check channel overrides if your private rooms restrict the bot.
