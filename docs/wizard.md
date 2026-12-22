@@ -6,7 +6,7 @@ You’ll run the bot and Pandora on one Windows PC. The **Discord application ow
 
 ## 1. Get the files
 
-[Download the Windows wizard preview ZIP](https://github.com/Anubiis99/PandoraBot-Downloads/releases/download/wizard-preview-3/PandoraBot-Wizard-Preview-3-Windows-x64.zip) under **Releases**. Select **Extract All** and keep the folder in a permanent location. The ZIP includes Node.js and the bot libraries. Use a current version of Edge or Chrome.
+[Download the Windows wizard preview ZIP](https://github.com/Anubiis99/PandoraBot-Downloads/releases/download/wizard-preview-4/PandoraBot-Wizard-Preview-4-Windows-x64.zip) under **Releases**. Select **Extract All** and keep the folder in a permanent location. The ZIP includes Node.js and the bot libraries. Use a current version of Edge or Chrome.
 
 Open **PandoraBot.exe** to begin. Run **Start.cmd** only if you prefer a console. Never start both. Use **Setup.html** in the extracted folder for the illustrated checklist. To check the bundle, open a terminal there and run `.\Start.cmd test`. This checks local libraries without signing in.
 
@@ -15,15 +15,17 @@ Open **PandoraBot.exe** to begin. Run **Start.cmd** only if you prefer a console
 ## 2. Connect Discord
 
 1. Sign in to the [Discord Developer Portal](https://discord.com/developers/applications) as the person who will host. Choose **New Application** and name it **Pandora Bot**, or open the dedicated bot you already own.
-2. Open the **Installation** tab in the left sidebar. Keep **Guild Install** checked.
+2. Open the **Installation** tab in the left sidebar.
 3. Scroll to **Install Link**, open the dropdown, select **None** and click **Save Changes**.
 4. Open **Bot**, turn off **Public Bot** and click **Save Changes** again. Leave privileged intents off and the Interactions Endpoint URL empty.
 
 ![Step 2 in the wizard showing Installation, Install Link, None and Save Changes](images/wizard-installation.png)
 
 5. In the wizard, choose **I’ve saved the settings**. Reuse the saved bot token if you have one. Otherwise, obtain it on the **Bot** page. **Reset Token** invalidates the previous token, so use it only if needed. Paste the bot token into the launcher’s hidden prompt. Saving it for your Windows account is optional.
-6. Click **Invite my bot** if the wizard asks. Choose **Add to Server**, select your private server and authorize **View Channels**, **Send Messages**, **Connect** and **Speak**. The private app owner needs **Manage Server** to install it. Check channel overrides if your private rooms restrict the bot.
+6. Click **Invite my bot**. Select your server in Discord. Click **Authorize**.
 7. Wait for the browser or Pandora step and keep the launcher running. You only need the invite once.
+
+![Invite my bot opens Discord](images/wizard-invite.png)
 
 Keep tokens and verification codes out of screenshots, Discord chat and GitHub. The launcher needs the **bot token**. You’ll enter your Pandora credentials only on Pandora’s own site.
 
@@ -81,13 +83,18 @@ Run **PandoraBot.exe**, choose **Start PandoraBot** if you saved your token, ope
 
 ## Troubleshooting
 
+Choose **Troubleshoot invites** on the invitation screen for help with Discord permissions.
+
 | Symptom | Check first |
 | --- | --- |
+| Discord won’t let me add the bot | In the Discord Developer Portal, open your app’s **Installation** tab. If **Guild Install** is off, turn it on and click **Save Changes**. Reopen the invite. |
 | `/pandora` sends as text | Wait for the wizard to reach voice setup, verify the bot is a member and check **Use Application Commands**. Pick the suggestion in server chat. |
 | The extension shows **!** | Keep one launcher running, then click **Retry**. Check private browsing permission and that you selected the playing tab. |
 | Voice is silent | Check **LIVE**, the meter, Pandora’s volume and the bot’s **Speak** permission. Ask listeners to check local mute. |
 | Only recent stations appear | Open **My Collection → Stations**, scroll, then run `/list` again. Numbers may change after reconnecting. |
 | The player says **LAST PLAYED** | Join voice as the app owner and press **Open player** to start another session. |
+
+![Wizard invite troubleshooting](images/wizard-troubleshooting.png)
 
 ## On the host PC
 

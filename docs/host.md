@@ -13,9 +13,9 @@ Open **Setup.html** in the extracted folder for the illustrated checklist. To ch
 ## 2. Connect Discord
 
 1. Sign in to the [Discord Developer Portal](https://discord.com/developers/applications) as the person who will host. Create an application or open the dedicated bot you already own.
-2. Under **Installation**, enable **Guild Install**, set **Install Link** to **None** and save. On **Bot**, turn off **Public Bot** for this private setup. Leave privileged intents off and the Interactions Endpoint URL empty.
+2. Open **Installation** in the left sidebar. Set **Install Link** to **None** and click **Save Changes**. On **Bot**, turn off **Public Bot** for this private setup. Leave privileged intents off and the Interactions Endpoint URL empty.
 3. Double-click **Start.cmd**. Reuse the saved bot token if you have one. Otherwise, obtain it on the **Bot** page. **Reset Token** invalidates the previous token, so use it only if needed. Paste the bot token into the launcher’s hidden prompt. Saving it for your Windows account is optional.
-4. Open the Discord invite link printed by the launcher. Choose **Add to Server**, select your private server and authorize **View Channels**, **Send Messages**, **Connect** and **Speak**. The private app owner needs **Manage Server** to install it. Check channel overrides if your private rooms restrict the bot.
+4. Open the Discord invite link printed by the launcher. Select your server in Discord. Click **Authorize**.
 5. Wait for **Ready** and keep the launcher running. You only need the invite once.
 
 Keep tokens and verification codes out of screenshots, Discord chat and GitHub. The launcher needs the **bot token**. You’ll enter your Pandora credentials only on Pandora’s own site.
@@ -72,6 +72,7 @@ Run **Start.cmd**, wait for **Ready**, open PandoraBot, start a station and clic
 
 | Symptom | Check first |
 | --- | --- |
+| Discord won’t let me add the bot | In the Discord Developer Portal, open your app’s **Installation** tab. If **Guild Install** is off, turn it on and click **Save Changes**. Reopen the invite. |
 | `/pandora` sends as text | Wait for **Ready**, verify the bot is a member and check **Use Application Commands**. Pick the suggestion in server chat. |
 | The extension shows **!** | Keep one launcher running, then click **Retry**. Check private browsing permission and that you selected the playing tab. |
 | Voice is silent | Check **LIVE**, the meter, Pandora’s volume and the bot’s **Speak** permission. Ask listeners to check local mute. |
