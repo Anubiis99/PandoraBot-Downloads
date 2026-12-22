@@ -1,56 +1,48 @@
 # PandoraBot for Windows
 
-Play Pandora in a private Discord voice channel. One host runs the bot on a Windows x64 PC. Everyone else can join from Discord on desktop or mobile.
+Stream Pandora in a private voice channel from a Windows x64 PC. [Listeners and DJs](docs/listeners.md) only need Discord.
 
-## [Download the setup wizard for Windows x64](https://github.com/Anubiis99/PandoraBot-Downloads/releases/download/wizard-preview-4/PandoraBot-Wizard-Preview-4-Windows-x64.zip)
+**[Download the Windows setup wizard](https://github.com/Anubiis99/PandoraBot-Downloads/releases/download/wizard-preview-4/PandoraBot-Wizard-Preview-4-Windows-x64.zip)** · [Preview 4 release notes](https://github.com/Anubiis99/PandoraBot-Downloads/releases/tag/wizard-preview-4) · [Stable 1.6.2 console download](https://github.com/Anubiis99/PandoraBot-Downloads/releases/download/v1.6.2/PandoraBot-1.6.2-Windows-x64.zip)
 
-**Preview 4 · Based on PandoraBot 1.6.2** · [Wizard guide](docs/wizard.md) · [Release notes](https://github.com/Anubiis99/PandoraBot-Downloads/releases/tag/wizard-preview-4)
+<p align="center">
+  <img src="docs/images/wizard.gif" width="370" alt="PandoraBot welcome screen with a moving waveform and the Get started button">
+</p>
 
-When you reach the invitation screen, click **Invite my bot**. Select your server in Discord. Click **Authorize**.
+## Host your first session
 
-1. Choose **Extract All** and open **PandoraBot.exe** in the extracted folder.
-2. Follow the wizard to create or connect your own Discord bot and invite it to one server you manage.
-3. Add the extension in Edge or Chrome, sign in on Pandora and start a station. Keep the wizard and Pandora open while you host.
+You’ll need a Pandora account, Edge or Chrome, and **Manage Server** permission in Discord. The unsigned preview includes Node.js and the playback libraries.
 
-The wizard checks your connections, prepares the invitation and copies the extension folder path. You can save the bot token encrypted for your Windows account. Node.js and playback libraries are bundled.
+Right-click the ZIP, choose **Extract All**, then open `PandoraBot.exe` and click **Get started**. The wizard checks your connections and skips completed steps.
 
-| Set up your bot | Connect your browser |
-| --- | --- |
-| ![Animated welcome screen with a moving waveform](docs/images/wizard.gif) | ![Extension setup](docs/images/wizard-browser.png) |
+<details>
+<summary><strong>Walk me through the wizard</strong></summary>
 
-This unsigned preview passed simulated playback tests. Live Discord and Pandora testing is still pending. Stop your existing launcher before starting the preview. To switch back, close the wizard and reopen your previous launcher with its matching extension.
+1. **Create your bot** in the [Discord Developer Portal](https://discord.com/developers/applications). Name it **Pandora Bot**.
+2. **Make it private.** Under **Installation**, set **Install Link** to **None** and save. Under **Bot**, turn off **Public Bot** and save again.
+3. **Connect Discord.** Copy your bot token from the **Bot** page and paste it only into the wizard. To reuse it on this PC, select **Remember**.
+4. **Invite your bot.** Click **Invite my bot**. Select your server in Discord. Click **Authorize**.
+5. **Add the extension.** Choose your browser in the wizard and click the button to copy the folder path. Enable **Developer mode**, click **Load unpacked**, and paste the path. Under **Details**, allow InPrivate or Incognito.
+6. **Play a station.** Open Pandora from the wizard and sign in on Pandora. Start a station, then click the extension on that tab. Look for **ON**.
+7. **Join a voice channel.** In a private server chat, select `/pandora` from Discord’s command list. Keep the wizard and Pandora tab open while hosting.
 
-### [Download stable 1.6.2 for Windows x64](https://github.com/Anubiis99/PandoraBot-Downloads/releases/download/v1.6.2/PandoraBot-1.6.2-Windows-x64.zip)
+</details>
 
-The stable build uses the console. Extract the ZIP, open **Setup.html**, then run **Start.cmd**. [Stable host guide](docs/host.md)
+[Illustrated guide](docs/wizard.md) · [Troubleshooting](docs/wizard.md#troubleshooting) · [Manual updates](docs/wizard.md#update-pandorabot)
 
-**Listeners and DJs** — [Join a session](docs/listeners.md). You only need Discord.
+## Inside Discord
 
-| Discord player | Host extension |
-| --- | --- |
-| ![Open player and album artwork](docs/images/shared-player.png) | ![Connected Edge or Chrome extension](docs/images/popup.png) |
+Join voice and select `/pandora` in server chat. Anyone who can read that chat can see the song and station. Click **Open player** for your private controls.
 
-## First session
+<p align="center">
+  <img src="docs/images/player-sample.png" width="484" alt="Sample host player waiting for Pandora, with playback, stations, ratings, DJ access, update and disconnect controls">
+</p>
 
-1. Create your own Discord application and invite it to a server you manage. Only enter its bot token in your local launcher.
-2. Load the included **extension** folder in Edge or Chrome. Allow it in private windows, click PandoraBot and sign in on Pandora.
-3. Play a station, click PandoraBot on the private tab and wait for **ON**. Join server voice and select **/pandora** in chat.
-4. Share the **Open player** button. Grant playback access with **/access**. Only the host can rate tracks, manage DJs and end voice.
-
-[Wizard guide](docs/wizard.md) · [Stable host guide](docs/host.md) · [Listener and DJ guide](docs/listeners.md) · [Latest stable release](https://github.com/Anubiis99/PandoraBot-Downloads/releases/latest)
-
-**Privacy** — Anyone who can read the chosen chat can see the song, artwork, station and voice channel. The card retains the last song when disconnected. Use a restricted chat. Keep your bot token and Pandora sign-in private.
-
-This repository contains guides and downloadable builds. Use the **Windows x64 ZIP** in Releases. GitHub's automatic source archives only contain the files on this page. Public builds use [manual updates](docs/host.md#update-pandorabot).
-
-PandoraBot is an independent project. Only share audio you have permission to stream.
+The sample shows the **host’s controls** before a song loads. Use `/access` to let DJs play, pause, skip and switch stations. Only the host can rate songs, manage DJs and disconnect the bot.
 
 ## What would you like to see next?
 
-If you’re enjoying PandoraBot, I’d love to hear your ideas. I’d be happy to build versions for Apple devices and Linux if there’s interest. Let me know which device and operating system you’d use.
+I’d be happy to build versions for Apple devices or Linux if there’s interest. Tell me which device you use. Please suggest features below instead of editing the code yourself.
 
-Please refrain from editing the code or adding features yourself. Use the form below to tell me what you’d like me to build or improve.
+**[Suggest a feature](https://github.com/Anubiis99/PandoraBot-Downloads/issues/new?template=feature-request.yml)** · [Browse suggestions](https://github.com/Anubiis99/PandoraBot-Downloads/issues)
 
-**[Suggest a feature](https://github.com/Anubiis99/PandoraBot-Downloads/issues/new?template=feature-request.yml)** · [Browse existing suggestions](https://github.com/Anubiis99/PandoraBot-Downloads/issues?q=is%3Aissue+%22%5BIdea%5D%22+in%3Atitle)
-
-Suggestions are public and require a GitHub account. Please keep bot tokens, passwords and private server details out of your post.
+Suggestions are public and require a GitHub account. Keep tokens, passwords and server details private.
