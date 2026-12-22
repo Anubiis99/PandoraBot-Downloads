@@ -2,11 +2,11 @@
 
 Play Pandora in a private Discord voice channel. One host runs the bot on a Windows x64 PC. Everyone else can join from Discord on desktop or mobile.
 
-## [Download the setup wizard for Windows x64](https://github.com/Anubiis99/PandoraBot-Downloads/releases/download/wizard-preview-2/PandoraBot-Wizard-Preview-2-Windows-x64.zip)
+## [Download the setup wizard for Windows x64](https://github.com/Anubiis99/PandoraBot-Downloads/releases/download/wizard-preview-3/PandoraBot-Wizard-Preview-3-Windows-x64.zip)
 
-**Preview 2 · Based on PandoraBot 1.6.2** · [Wizard guide](docs/wizard.md) · [Release notes](https://github.com/Anubiis99/PandoraBot-Downloads/releases/tag/wizard-preview-2)
+**Preview 3 · Based on PandoraBot 1.6.2** · [Wizard guide](docs/wizard.md) · [Release notes](https://github.com/Anubiis99/PandoraBot-Downloads/releases/tag/wizard-preview-3)
 
-The wizard now has a black waveform icon, square corners and a moving waveform that follows your Windows animation preferences.
+Step 2 now walks you through the **Installation** tab in Discord. Keep **Guild Install** on, set **Install Link** to **None** and click **Save Changes** before turning off **Public Bot**.
 
 1. Choose **Extract All** and open **PandoraBot.exe** in the extracted folder.
 2. Follow the wizard to create or connect your own Discord bot and invite it to one server you manage.
