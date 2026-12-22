@@ -1,0 +1,36 @@
+name: Suggest a feature
+description: Request a new feature, an improvement or support for another platform.
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping shape PandoraBot! Please [check existing suggestions](https://github.com/Anubiis99/PandoraBot-Downloads/issues) first. If someone's already shared your idea, give it a thumbs-up or add a comment.
+
+        **Your post will be public.** Leave out tokens, passwords, invite links and personal information.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like PandoraBot to do?
+      description: Tell me what you'd like to see and how it would help you.
+      placeholder: "I'd like to host from my MacBook so I can run PandoraBot without a Windows PC."
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Which platforms would you use?
+      description: Select all that apply, or leave this blank if your idea works everywhere.
+      multiple: true
+      options:
+        - Windows
+        - macOS
+        - iPhone or iPad
+        - Linux
+        - Other
+  - type: input
+    id: device
+    attributes:
+      label: Device or operating system
+      description: For platform requests, include your device model or Linux distribution if you know it.
+      placeholder: "MacBook Air M2, iPad Air, Ubuntu or Fedora"

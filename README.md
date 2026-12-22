@@ -44,3 +44,13 @@ The stable build uses the console. Extract the ZIP, open **Setup.html**, then ru
 This repository contains guides and downloadable builds. Use the **Windows x64 ZIP** in Releases. GitHub's automatic source archives only contain the files on this page. Public builds use [manual updates](docs/host.md#update-pandorabot).
 
 PandoraBot is an independent project. Only share audio you have permission to stream.
+
+## What would you like to see next?
+
+If you’re enjoying PandoraBot, I’d love to hear your ideas. I’d be happy to build versions for Apple devices and Linux if there’s interest. Let me know which device and operating system you’d use.
+
+Please refrain from editing the code or adding features yourself. Use the form below to tell me what you’d like me to build or improve.
+
+**[Suggest a feature](https://github.com/Anubiis99/PandoraBot-Downloads/issues/new?template=feature-request.yml)** · [Browse existing suggestions](https://github.com/Anubiis99/PandoraBot-Downloads/issues?q=is%3Aissue+%22%5BIdea%5D%22+in%3Atitle)
+
+Suggestions are public and require a GitHub account. Please keep bot tokens, passwords and private server details out of your post.
