@@ -6,7 +6,7 @@ You’ll run the bot and Pandora on one Windows PC. The **Discord application ow
 
 ## 1. Get the files
 
-[Download the Windows wizard preview ZIP](https://github.com/Anubiis99/PandoraBot-Downloads/releases/download/wizard-preview-5/PandoraBot-Wizard-Preview-5-Windows-x64.zip). Right-click the ZIP and choose **Extract All**. Pick an empty folder where you can leave PandoraBot. Extracting over an older copy can leave extra files behind. Node.js and the bot libraries are included. Use Edge or Chrome.
+[Download the Windows wizard preview ZIP](https://github.com/Anubiis99/PandoraBot-Downloads/releases/download/wizard-preview-6/PandoraBot-Wizard-Preview-6-Windows-x64.zip). Right-click the ZIP and choose **Extract All**. Pick an empty folder where you can leave PandoraBot. Extracting over an older copy can leave extra files behind. Node.js and the bot libraries are included. Use Edge or Chrome.
 
 Open **PandoraBot.exe** for setup and every session after that. Keep the **app** and **extension** folders beside it. The wizard’s **Setup guide** button brings you back to this page.
 
@@ -68,18 +68,24 @@ Turn on **Developer mode**, select **Load unpacked** and choose the **extension*
 - **Like** and **Dislike** rate the track on your Pandora account. Dislike may advance playback. Only the host gets these controls.
 - **Disconnect in Discord** ends voice. Leaving the voice channel also ends your session. **Disconnect in the extension** stops the tab capture as well. Pandora may keep playing locally. Sign out on Pandora or close all private windows for that profile when finished.
 
+## Desktop shortcut
+
+On **You’re on the air**, leave **Create desktop shortcut** checked and click **Minimize to keep playing**. Keep the extracted folder in place. If you uncheck the box, the wizard remembers your choice. You can check it again on a later visit.
+
+![Final wizard screen with Create desktop shortcut checked above Minimize to keep playing](images/wizard-live.png)
+
 ## Next session
 
-Open **PandoraBot.exe** again. If you saved your token, click **Start PandoraBot**. Open Pandora, play a station and click the extension on the playing tab. When **ON** appears, join voice and press **Open player** on the existing card or run `/pandora`.
+Double-click **PandoraBot** on your Windows desktop or open **PandoraBot.exe** in the extracted folder. If you saved your token, click **Start PandoraBot**. Open Pandora, play a station and click the extension on the playing tab. When **ON** appears, join voice and press **Open player** on the existing card or run `/pandora`.
 
 ## Update PandoraBot
 
-In Preview 5, **Check for updates** in the extension and **Update** in Discord point to the [GitHub download page](https://github.com/Anubiis99/PandoraBot-Downloads). Updates are manual.
+In Preview 6, **Check for updates** in the extension and **Update** in Discord point to the [GitHub download page](https://github.com/Anubiis99/PandoraBot-Downloads). Updates are manual.
 
 1. Compare the preview number in the ZIP filename with the one on GitHub. The extension version may stay the same across wizard previews.
 2. End the session, close the private player and stop the wizard. Back up the current folder.
 3. Extract the new ZIP to a clean folder. If using the same path, reload the extension. If you changed the path, load the new extension folder and check its private browsing permission.
-4. Open **PandoraBot.exe** in the new folder and reconnect. To go back, restore the previous folder and its matching extension.
+4. Open **PandoraBot.exe** in the new folder and reconnect. If you had a shortcut, leave **Update desktop shortcut** checked and click **Minimize to keep playing**. To go back, restore the previous folder and its matching extension.
 
 ## Troubleshooting
 
@@ -100,4 +106,4 @@ Choose **Troubleshoot invites** on the invitation screen for help with Discord p
 
 The extension sends the selected tab’s audio to the local bot during voice. It also reads playback details and loaded stations. PandoraBot doesn’t ask for a microphone or store your Pandora password. Private windows in the same browser profile can share a login.
 
-The Windows folder `%LOCALAPPDATA%\PandoraBot` can contain your browser choice in `wizard-browser.txt`, a Windows-encrypted key in `wizard.dat`, an older encrypted token in `bot.xml`, DJ IDs in `access` and message IDs in `panels`. Keep this folder private. Share only the [listener guide](listeners.md) with your group.
+The Windows folder `%LOCALAPPDATA%\PandoraBot` can contain your shortcut preference in `desktop-shortcut.off`, your browser choice in `wizard-browser.txt`, a Windows-encrypted key in `wizard.dat`, an older encrypted token in `bot.xml`, DJ IDs in `access` and message IDs in `panels`. Keep this folder private. Share only the [listener guide](listeners.md) with your group.
