@@ -2,7 +2,7 @@
 
 Stream Pandora in a private voice channel from a Windows x64 PC. [Listeners and DJs](docs/listeners.md) only need Discord.
 
-**[Download the Windows setup wizard](https://github.com/Anubiis99/PandoraBot-Downloads/releases/download/wizard-preview-4/PandoraBot-Wizard-Preview-4-Windows-x64.zip)** · [Preview 4 release notes](https://github.com/Anubiis99/PandoraBot-Downloads/releases/tag/wizard-preview-4) · [Stable 1.6.2 console download](https://github.com/Anubiis99/PandoraBot-Downloads/releases/download/v1.6.2/PandoraBot-1.6.2-Windows-x64.zip)
+**[Download the Windows setup wizard](https://github.com/Anubiis99/PandoraBot-Downloads/releases/download/wizard-preview-5/PandoraBot-Wizard-Preview-5-Windows-x64.zip)** · [Preview 5 release notes](https://github.com/Anubiis99/PandoraBot-Downloads/releases/tag/wizard-preview-5)
 
 <p align="center">
   <img src="docs/images/wizard.gif" width="370" alt="PandoraBot welcome screen with a moving waveform and the Get started button">
@@ -12,7 +12,9 @@ Stream Pandora in a private voice channel from a Windows x64 PC. [Listeners and 
 
 You’ll need a Pandora account, Edge or Chrome, and **Manage Server** permission in Discord. The unsigned preview includes Node.js and the playback libraries.
 
-Right-click the ZIP, choose **Extract All**, then open `PandoraBot.exe` and click **Get started**. The wizard checks your connections and skips completed steps.
+Right-click the ZIP and choose **Extract All**. Use a new folder so older files stay separate. Open **PandoraBot.exe** and click **Get started**. Keep the **app** and **extension** folders beside it.
+
+**Coming back?** Open **PandoraBot.exe** again. If you saved your token, click **Start PandoraBot**. [Resume your session](docs/wizard.md#next-session).
 
 <details>
 <summary><strong>Walk me through the wizard</strong></summary>
