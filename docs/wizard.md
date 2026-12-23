@@ -6,7 +6,7 @@ You’ll run the bot and Pandora on one Windows PC. The **Discord application ow
 
 ## 1. Get the files
 
-[Download the Windows wizard preview ZIP](https://github.com/Anubiis99/PandoraBot-Downloads/releases/download/wizard-preview-6/PandoraBot-Wizard-Preview-6-Windows-x64.zip). Right-click the ZIP and choose **Extract All**. Pick an empty folder where you can leave PandoraBot. Extracting over an older copy can leave extra files behind. Node.js and the bot libraries are included. Use Edge or Chrome.
+[Download the Windows wizard preview ZIP](https://github.com/Anubiis99/PandoraBot-Downloads/releases/download/wizard-preview-7/PandoraBot-Wizard-Preview-7-Windows-x64.zip). Right-click the ZIP and choose **Extract All**. Pick an empty folder where you can leave PandoraBot. Extracting over an older copy can leave extra files behind. Node.js and the bot libraries are included. Use Edge or Chrome.
 
 Open **PandoraBot.exe** for setup and every session after that. Keep the **app** and **extension** folders beside it. The wizard’s **Setup guide** button brings you back to this page.
 
@@ -33,24 +33,30 @@ Keep tokens and verification codes out of screenshots, Discord chat and GitHub. 
 
 ## 3. Load the browser extension
 
-Choose **Edge** or **Chrome** in the wizard. Click the button that opens extensions and copies the folder path. In **Load unpacked**, paste that path into the folder box with **Ctrl + V**. If the page doesn’t open, use the address below.
+In the wizard, choose **Edge** or **Chrome**. If setup skipped this screen, click **Extension setup** below **Open Pandora**. Select **Open extensions + copy folder path** for your browser. Use a regular browser window for setup.
 
-![Browser selection and extension instructions](images/wizard-browser.png)
+| Edge | Chrome |
+| --- | --- |
+| ![Edge extension setup](images/wizard-browser.png) | ![Chrome extension setup](images/wizard-chrome.png) |
 
 | Browser | Open in a regular window | Under PandoraBot → Details |
 | --- | --- | --- |
 | [Edge](https://learn.microsoft.com/en-us/microsoft-edge/extensions/getting-started/extension-sideloading) | `edge://extensions` | Allow in InPrivate |
 | [Chrome](https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world) | `chrome://extensions` | Allow in Incognito |
 
-Turn on **Developer mode**, select **Load unpacked** and choose the **extension** subfolder containing `manifest.json`. Enable the private-window setting above. Find **PandoraBot • Voice bridge** under the puzzle-piece icon.
+1. Turn on **Developer mode** and click **Load unpacked**.
+2. In the folder box, press **Ctrl + V** and click **Select Folder**. Choose the **extension** folder beside **PandoraBot.exe**. Leave the files inside it alone.
+3. On **PandoraBot • Voice bridge**, click **Details** and enable the private-window setting above. Click **Continue to Pandora** in the wizard.
+
+**Already installed?** Choose **Already installed? Check settings or update** in the wizard. Check that PandoraBot is enabled and has private-window access. If you changed files in the same folder, click **Reload**. If the folder moved, use **Load unpacked** with the new path. A normal restart only needs the [two connection checks](#next-session).
 
 ![The live Edge extensions menu showing PandoraBot Voice bridge](images/edge-menu.png)
 
 ## 4. Start the music
 
-1. Click PandoraBot in your regular browser window. In the private window, verify you’re on [www.pandora.com](https://www.pandora.com/), sign in and play a station.
+1. Click **Open Pandora** in the wizard. In the private window, verify you’re on [www.pandora.com](https://www.pandora.com/), sign in and play a station.
 2. Open **My Collection → Stations** and scroll to load the stations you want available in Discord.
-3. With that private Pandora tab selected, click PandoraBot again. **ON** means the tab is connected. Keep the wizard and Pandora tab open. If a separate audio tab says to keep it open, leave it open too.
+3. With that private Pandora tab selected, click **Extensions** (the puzzle piece) → **PandoraBot • Voice bridge**. Click **Connect** if shown. **ON** means the tab is connected. Keep the wizard and Pandora tab open. If a separate audio tab says to keep it open, leave it open too.
 4. Join a voice channel. In your chosen server chat, type `/pan` and select **/pandora** from Discord’s suggestions. Wait for **LIVE**. Open the extension to check the meter, then click outside to dismiss it.
 
 | Pandora playback | Connected extension |
@@ -76,11 +82,18 @@ On **You’re on the air**, leave **Create desktop shortcut** checked and click 
 
 ## Next session
 
-Double-click **PandoraBot** on your Windows desktop or open **PandoraBot.exe** in the extracted folder. If you saved your token, click **Start PandoraBot**. Open Pandora, play a station and click the extension on the playing tab. When **ON** appears, join voice and press **Open player** on the existing card or run `/pandora`.
+Double-click **PandoraBot** on the desktop or open **PandoraBot.exe**. If you saved your token, click **Start PandoraBot**. The wizard checks your Discord server automatically. **After every restart, check both connections.**
+
+![Returning host screen with the two connection checks](images/wizard-restart.png)
+
+1. **Browser → ON.** On the playing private Pandora tab, click **PandoraBot • Voice bridge** in the extensions menu. Click **Connect** if offered or **Retry** after an error. Wait for **ON**. If the tab already reconnected, go straight to Discord.
+2. **Discord → LIVE.** Join a voice channel. In server chat, click **Open player** on the existing card. If there’s no card, select `/pandora` from Discord’s command list and press Enter. Look for **LIVE** on the extension and **You’re on the air** in the wizard.
+
+If you see **ON** without **LIVE**, the tab is connected and Discord voice still needs to start. If the extension is missing, check [Edge or Chrome settings](#3-load-the-browser-extension).
 
 ## Update PandoraBot
 
-In Preview 6, **Check for updates** in the extension and **Update** in Discord point to the [GitHub download page](https://github.com/Anubiis99/PandoraBot-Downloads). Updates are manual.
+In Preview 7, **Check for updates** in the extension and **Update** in Discord point to the [GitHub download page](https://github.com/Anubiis99/PandoraBot-Downloads). Updates are manual.
 
 1. Compare the preview number in the ZIP filename with the one on GitHub. The extension version may stay the same across wizard previews.
 2. End the session, close the private player and stop the wizard. Back up the current folder.
@@ -95,6 +108,7 @@ Choose **Troubleshoot invites** on the invitation screen for help with Discord p
 | --- | --- |
 | Discord won’t let me add the bot | In the Discord Developer Portal, open your app’s **Installation** tab. If **Guild Install** is off, turn it on and click **Save Changes**. Reopen the invite. |
 | `/pandora` sends as text | Wait for the wizard to reach voice setup, verify the bot is a member and check **Use Application Commands**. Pick the suggestion in server chat. |
+| The server check is taking a while | Wait for Discord to respond. Clicking the extension cannot finish the server check. If it times out, check your internet connection and restart PandoraBot. |
 | The extension shows **!** | Keep one wizard running, then click **Retry**. Check private browsing permission and that you selected the playing tab. |
 | Voice is silent | Check **LIVE**, the meter, Pandora’s volume and the bot’s **Speak** permission. Ask listeners to check local mute. |
 | Only recent stations appear | Open **My Collection → Stations**, scroll, then run `/list` again. Numbers may change after reconnecting. |

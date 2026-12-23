@@ -2,7 +2,7 @@
 
 Stream Pandora in a private voice channel from a Windows x64 PC. [Listeners and DJs](docs/listeners.md) only need Discord.
 
-**[Download the Windows setup wizard](https://github.com/Anubiis99/PandoraBot-Downloads/releases/download/wizard-preview-6/PandoraBot-Wizard-Preview-6-Windows-x64.zip)** · [Preview 6 release notes](https://github.com/Anubiis99/PandoraBot-Downloads/releases/tag/wizard-preview-6)
+**[Download the Windows setup wizard](https://github.com/Anubiis99/PandoraBot-Downloads/releases/download/wizard-preview-7/PandoraBot-Wizard-Preview-7-Windows-x64.zip)** · [Preview 7 release notes](https://github.com/Anubiis99/PandoraBot-Downloads/releases/tag/wizard-preview-7)
 
 <p align="center">
   <img src="docs/images/wizard.gif" width="370" alt="PandoraBot welcome screen with a moving waveform and the Get started button">
@@ -16,7 +16,12 @@ Right-click the ZIP and choose **Extract All**. Use a new folder so older files 
 
 On **You’re on the air**, leave **Create desktop shortcut** checked and click **Minimize to keep playing**.
 
-**Coming back?** Double-click **PandoraBot** on your desktop or open **PandoraBot.exe** again. If you saved your token, click **Start PandoraBot**. [Resume your session](docs/wizard.md#next-session).
+**After every restart, check both connections.** Open PandoraBot and click **Start PandoraBot** if you saved your token.
+
+1. **Browser** — Play a station in the private window. Click the PandoraBot extension on that tab. Click **Connect** if shown. Look for **ON**.
+2. **Discord** — Join voice and click **Open player** on the bot’s card or run `/pandora`. Look for **LIVE** on the extension.
+
+[Restart checklist](docs/wizard.md#next-session) · [Edge and Chrome settings](docs/wizard.md#3-load-the-browser-extension)
 
 <details>
 <summary><strong>Walk me through the wizard</strong></summary>
